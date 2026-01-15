@@ -1,0 +1,18 @@
+# Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+.mvn/
+.gradle/
+
+# Angular
+node_modules/
+dist/
+.angular/
+
+# IDE
+.idea/
+.vscode/
